@@ -20,7 +20,7 @@
 ```
 - NOTE: Orders matters
 
-## Route Parameters
+## Route Param  eters
 - Route parameters are named URL segments used to capture dynamic values at specific positions in the URL. The captured values are automatically populated in the `req.params` object
 - What if we wanted to have a route for all messages for any username, for example, `/odin/messages` or `/thor/messages`? Just like with React Router, we can use route parameters, and a path can contain as many of these parameters as we need.
 - To denote such paramters we can use `:` followed by name of characters
@@ -90,3 +90,4 @@ app.listen(PORT, (error) => {
 });
 ```
 - We specify that any requests with paths starting with `/authors` will be passed through `authorRouter` for route matching. If our request starts with `/books`, it will skip these author routes and then check the routes in `bookRouter` instead. Any other requests that don’t start with either of these will run through `indexRouter`.
+- At the end of the day, Router is nothing but a container for routes, you can put similiar routes in a container and the use the said container in a `app.js`.

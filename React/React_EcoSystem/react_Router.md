@@ -36,7 +36,7 @@
 ```
 //main.jsx
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot } from "react-dom/client";x
 import { createBrowserRouter, RouterProvider } from "react-router";
 import App from "./App";
 import Profile from "./Profile";
@@ -57,10 +57,10 @@ createRoot(document.getElementById("root")).render(
 );
 ```
 - Let's see what's happening here
-- 1) We import `createBrowserRouter`, `RouterProvider` from react-router
-- 2) We define an array of paths and components and pass it to `createBrowserRouter` and it creates a router objects(this objects handles heavy lifting stuff like browser history and back button)
-- 3) Then we pass the object into `RouterProvider` which is rendered.
-- 4) The `<Link>` component in React Router is used for client-side navigation, allowing users to move between different views/pages in your app instantly without triggering a browser refresh. And it converts into `<a>` during runtime.
+ 1) We import `createBrowserRouter`, `RouterProvider` from react-router
+ 2) We define an array of paths and components and pass it to `createBrowserRouter` and it creates a router objects(this objects handles heavy lifting stuff like browser history and back button)
+ 3) Then we pass the object into `RouterProvider` which is rendered.
+ 4) The `<Link>` component in React Router is used for client-side navigation, allowing users to move between different views/pages in your app instantly without triggering a browser refresh. And it converts into `<a>` during runtime.
 
 ## Nested Routes
 - Nested routes is a powerful tool that can render/change a specific portion of page without replacing the entire page
